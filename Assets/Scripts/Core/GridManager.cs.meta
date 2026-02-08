@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2a4d6691c63719749a9f15c6fd6b0de1
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - cellPrefab: {fileID: 4628507782174554834, guid: 458bc8dd6828c024bab2b3bb7e2cfecb, type: 3}
+  - player1DiscPrefab: {fileID: 4769790688030350664, guid: c3a8fd5451061904bb12819bda8a83ad, type: 3}
+  - player2DiscPrefab: {fileID: 4065605120041287604, guid: 5b274a1b2402db64c8eb2db94926e3dc, type: 3}
+  - gridParent: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
